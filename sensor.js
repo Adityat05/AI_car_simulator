@@ -48,7 +48,7 @@ class Sensor{
                     touches.push(value);
                 }
             }
-        }
+        } 
         if(touches.length==0){
             return null;
         }else{
